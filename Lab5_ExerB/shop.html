@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bookstore</title>
+
+    <!-- Google Fonts: Roboto for body and Merriweather for headings -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Merriweather:wght@400;700&display=swap"
+          rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="shop.css">
+
+</head>
+
+<body>
+
+    <!--
+    PART 1: ERRORS FOUND AND CORRECTED
+
+    Error 1 (shop.html, Line 7):
+    Incorrect rel="stylesheets". Changed to rel="stylesheet".
+
+    Error 2 (shop.html, Line 10):
+    Internal CSS was placed inside the body.
+    Removed it and moved styling into the CSS file.
+
+    Error 3 (shop.html, Line 13):
+    Navigation links were placed in a plain ul.
+    Added the semantic nav element.
+
+    Error 4 (shop.html, Line 18):
+    Inline CSS used color=#1B4F72.
+    Corrected to color: #1B4F72.
+
+    Error 5 (shop.html, Line 18):
+    Heading styling was mixed into inline CSS.
+    Moved heading design to shop.css.
+
+    Error 6 (shop.css, Line 2):
+    Font name "Robotto" was incorrect.
+    Corrected to "Roboto".
+
+    Error 7 (shop.css, Line 4):
+    background-repeat used "no repeat".
+    Corrected to "no-repeat".
+
+    Error 8 (shop.css, Line 5):
+    Property "bacground-position" was misspelled.
+    Corrected to "background-position".
+
+    Error 9 (shop.css, Line 18):
+    Navigation link display was inline.
+    Changed to display: block.
+
+    Error 10 (shop.css, Line 23):
+    Incorrect selector li:a:hover.
+    Corrected to li a:hover.
+
+    Error 11 (shop.html, Line 20):
+    Table ID is "product", but CSS used "#products".
+    Changed CSS selector to "#product".
+
+    Error 12 (shop.css, Line 27):
+    border-collapse used invalid value "collapsed".
+    Corrected to "collapse".
+
+    Error 13 (shop.css, Line 34):
+    Only the second row was styled.
+    Changed to tr:nth-child(even).
+
+    Error 14 (shop.css, Line 37):
+    Incorrect pseudo-class "tr:hovered".
+    Corrected to tr:hover.
+
+    Error 15 (shop.css, Line 45):
+    Missing semicolon after background-color.
+    Added the semicolon.
+
+    Error 16:
+    The original page did not use header, nav, main
+    and footer semantic structure. Added these elements.
+    -->
+
+    <!-- HEADER SECTION -->
+    <header id="home">
+
+        <h1>Campus Bookstore</h1>
+
+        <p>
+            Textbooks, stationery and more for every student.
+        </p>
+
+    </header>
+
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <ul>
+            <li>
+                <a href="#home" class="active">Home</a>
+            </li>
+
+            <li>
+                <a href="#books">Books</a>
+            </li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+        </ul>
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- INTRODUCTION SECTION -->
+        <section id="intro">
+
+            <h2>Welcome to Campus Bookstore</h2>
+
+            <p>
+                Welcome to Campus Bookstore, your one-stop destination
+                for academic books, stationery and essential study
+                materials. We provide affordable products to support
+                students throughout their university journey.
+            </p>
+
+            <p>
+                Whether you need textbooks for your classes,
+                notebooks for taking notes or gadgets for your
+                assignments, we have something for every student.
+            </p>
+
+        </section>
+
+
+        <!-- BOOK PRODUCT TABLE -->
+        <section id="books">
+
+            <h2>Our Products</h2>
+
+            <p>
+                Browse our available products and check their prices
+                below.
+            </p>
+
+            <table id="product">
+
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Category</th>
+                        <th>Price (RM)</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Web Design Basics</td>
+                        <td>Textbook</td>
+                        <td class="price">45.00</td>
+                    </tr>
+
+                    <tr>
+                        <td>A4 Notebook</td>
+                        <td>Stationery</td>
+                        <td class="price">6.50</td>
+                    </tr>
+
+                    <tr>
+                        <td>USB Drive 32GB</td>
+                        <td>Gadget</td>
+                        <td class="price">25.00</td>
+                    </tr>
+
+                    <tr>
+                        <td>Highlighter Set</td>
+                        <td>Stationery</td>
+                        <td class="price">9.90</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                Have questions about our products?
+                Feel free to contact Campus Bookstore.
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:campusbookstore@example.com">
+                    campusbookstore@example.com
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER SECTION -->
+    <footer>
+
+        <p>
+            &copy; 2026 Campus Bookstore.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

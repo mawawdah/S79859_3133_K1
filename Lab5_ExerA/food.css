@@ -1,0 +1,205 @@
+
+/* =========================================
+   FOOD FESTIVAL WEBSITE
+   External CSS: food.css
+   ========================================= */
+
+
+/* 1. General Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #FBF7F0;
+    color: #2C2C2C;
+    font-family: "Open Sans", Arial, sans-serif;
+    font-size: 14px;
+}
+
+
+/* 2. Header Styling */
+
+header {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("header-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 65px 20px;
+    color: white;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 2.2rem;
+}
+
+header p {
+    margin: 0;
+    font-size: 13px;
+    color: white;
+    text-align: center;
+}
+
+
+/* 3. Navigation Bar */
+
+nav {
+    background-color: #333;
+    overflow: hidden;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+nav li {
+    float: left;
+}
+
+nav li a {
+    display: block;
+    padding: 14px 20px;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.25s ease;
+}
+
+nav li a:hover {
+    background-color: #111;
+}
+
+nav li a.active {
+    background-color: #E67E22;
+    color: white;
+}
+
+
+/* 4. Main Content */
+
+main {
+    width: 90%;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 25px 0;
+}
+
+section {
+    margin-bottom: 28px;
+}
+
+h2 {
+    margin-top: 12px;
+    margin-bottom: 16px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.45rem;
+}
+
+p {
+    line-height: 1.6;
+    text-align: justify;
+}
+
+
+/* 5. Table Styling */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+#food-menu {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+#food-menu th,
+#food-menu td {
+    border: 1px solid #ddd;
+    padding: 10px 12px;
+}
+
+#food-menu th {
+    background-color: #E67E22;
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+#food-menu tr:nth-child(even) {
+    background-color: #F2F2F2;
+}
+
+#food-menu tr:hover {
+    background-color: #FDEBD0;
+}
+
+#food-menu .price {
+    text-align: right;
+}
+
+
+/* 6. Footer Styling */
+
+footer {
+    padding: 12px 15px;
+    background-color: #EFE6D8;
+    color: #2C2C2C;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+    text-align: center;
+}
+
+
+/* 7. Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 45px 15px;
+    }
+
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    nav li a {
+        padding: 12px 13px;
+        font-size: 0.9rem;
+    }
+
+    #food-menu th,
+    #food-menu td {
+        padding: 8px;
+        font-size: 0.85rem;
+    }
+
+}
