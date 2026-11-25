@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock, Paper, Scissors Game</title>
+
+    <!-- Link CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Rock, Paper, Scissors</h1>
+        <p>Enter your name, start the game and choose Rock, Paper or Scissors!</p>
+    </header>
+
+    <main>
+
+        <!-- Player Information -->
+        <section class="panel">
+            <h2>Player Information</h2>
+
+            <label for="playerName">Your Name:</label>
+            <input type="text" id="playerName" placeholder="Enter your name">
+
+            <button onclick="startGame()">Start Game</button>
+
+            <p id="welcome"></p>
+        </section>
+
+        <!-- Game Section -->
+        <section class="panel">
+            <h2>Choose Your Move</h2>
+
+            <div class="choice-buttons">
+                <button onclick="playRound('rock')">Rock</button>
+                <button onclick="playRound('paper')">Paper</button>
+                <button onclick="playRound('scissors')">Scissors</button>
+            </div>
+
+            <!-- Player and Computer Images -->
+            <div class="versus-area">
+
+                <div>
+                    <h3>You</h3>
+                    <img id="playerImg" src="rock.png" alt="Player Choice">
+                </div>
+
+                <strong class="versus">VS</strong>
+
+                <div>
+                    <h3>Computer</h3>
+                    <img id="computerImg" src="rock.png" alt="Computer Choice">
+                </div>
+
+            </div>
+
+            <!-- Result Message -->
+            <p id="result">The result will appear here.</p>
+
+        </section>
+
+        <!-- Scoreboard Section -->
+        <section class="panel">
+            <h2>Scoreboard</h2>
+
+            <div class="scoreboard">
+
+                <p>Wins: <span id="wins">0</span></p>
+
+                <p>Losses: <span id="losses">0</span></p>
+
+                <p>Draws: <span id="draws">0</span></p>
+
+            </div>
+        </section>
+
+        <!-- History Table Section -->
+        <section class="panel">
+            <h2>History</h2>
+
+            <table id="history">
+
+                <thead>
+                    <tr>
+                        <th>Round</th>
+                        <th>You</th>
+                        <th>Computer</th>
+                        <th>Result</th>
+                    </tr>
+                </thead>
+
+                <tbody id="historyBody">
+                </tbody>
+
+            </table>
+
+            <!-- Summary and Reset Buttons -->
+            <button onclick="showSummary()">Show Summary</button>
+
+            <button class="reset-button" onclick="resetGame()">Reset</button>
+
+            <p id="summary"></p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p id="startTime">Game has not started.</p>
+        <p>&copy; 2026 Computer Science Club</p>
+    </footer>
+
+    <!-- Link JavaScript File -->
+    <script src="game.js"></script>
+
+</body>
+</html>

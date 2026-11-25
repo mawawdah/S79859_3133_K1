@@ -1,0 +1,91 @@
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    background: #f2f5f9;
+    color: #243447;
+}
+
+/* Main calculator container */
+.container {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 28px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin-top: 0;
+    color: #205375;
+}
+
+/* Form labels and input fields */
+label {
+    display: block;
+    margin-top: 16px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    margin-top: 7px;
+    border: 1px solid #b8c5d1;
+    border-radius: 5px;
+}
+
+/* Buttons and hover effect */
+button {
+    padding: 10px 16px;
+    margin: 16px 5px 10px 0;
+    color: white;
+    background: #3282b8;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #145374;
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#checkedTime {
+    color: #667788;
+    font-size: 14px;
+}
+
+/* Grade table styling */
+table {
+    width: 100%;
+    margin-top: 18px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #cbd5df;
+    text-align: center;
+}
+
+th {
+    color: white;
+    background: #205375;
+}
+
+tr:nth-child(even) {
+    background: #f1f6fa;
+}

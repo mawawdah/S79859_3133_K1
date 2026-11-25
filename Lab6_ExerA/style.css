@@ -1,0 +1,197 @@
+
+/* General Page Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #eef4f8;
+    color: #243447;
+}
+
+/* Header Styling */
+header {
+    max-width: 1000px;
+    margin: 0 auto 20px;
+    padding: 22px;
+    text-align: center;
+    color: white;
+    background: #205375;
+    border-radius: 10px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+header p {
+    margin: 0;
+}
+
+/* Main Content */
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.panel {
+    margin-bottom: 18px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.panel h2 {
+    margin-top: 0;
+    color: #205375;
+}
+
+/* Input Styling */
+input {
+    padding: 10px;
+    margin: 8px;
+    border: 1px solid #aab7c4;
+    border-radius: 5px;
+}
+
+/* Button Styling */
+button {
+    padding: 10px 16px;
+    margin: 5px;
+    color: white;
+    background: #3282b8;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+/* Button Hover Effect */
+button:hover {
+    background: #145374;
+    transform: translateY(-2px);
+}
+
+/* Reset Button */
+.reset-button {
+    background: #c0392b;
+}
+
+.reset-button:hover {
+    background: #922b21;
+}
+
+/* Choice Buttons */
+.choice-buttons {
+    text-align: center;
+}
+
+/* Player and Computer Images */
+.versus-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.versus-area img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    padding: 8px;
+    background: #f2f6f9;
+    border: 2px solid #d5e0e8;
+    border-radius: 12px;
+}
+
+.versus {
+    font-size: 22px;
+    color: #718096;
+}
+
+/* Result Message */
+#result {
+    font-weight: bold;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Scoreboard */
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    font-weight: bold;
+}
+
+.scoreboard span {
+    color: #205375;
+}
+
+/* History Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #cbd5df;
+    text-align: center;
+}
+
+/* Table Header */
+th {
+    color: white;
+    background: #205375;
+}
+
+/* Alternate Row Colour */
+tr:nth-child(even) {
+    background: #f1f6fa;
+}
+
+/* Summary */
+#summary {
+    font-weight: bold;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    max-width: 1000px;
+    margin: 20px auto 0;
+    text-align: center;
+    color: #667788;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .versus-area {
+        gap: 12px;
+    }
+
+    .versus-area img {
+        width: 85px;
+        height: 85px;
+    }
+
+    .scoreboard {
+        flex-direction: column;
+    }
+
+    input {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
