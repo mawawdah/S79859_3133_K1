@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!--
+        ERROR LIST FROM THE ORIGINAL GIVEN CODE (line numbers refer to the original PDF code):
+        1. Line 8: .banner used position: static; it must be position: relative for the overlay.
+        2. Line 12: Banner overlay used solid rgb(); use rgba() for transparency.
+        3. Line 25-27: Slideshow elements use class="slide", but JavaScript searched for "slides".
+        4. Line 45: slideIndex was used as an array index starting at 1; this skips the first slide and can be out of range.
+        5. Line 46: setTimeout(showSlides(), 3000) called the function immediately; pass showSlides without parentheses.
+        6. Line 51: JavaScript searched for id "Join", but the button id is "join" (IDs are case-sensitive).
+        7. Line 54: Progress width was assigned a number without a percent unit.
+        8. Line 58: querySelector("collapsible") omitted the class selector dot; use ".collapsible".
+        9. Line 61: A single = assignment was used in the if condition instead of a comparison/toggle.
+        10. Line 61-65: The FAQ logic targeted only one panel and could not independently control multiple FAQs.
+    -->
+
+    <!-- Fixed side navigation -->
+    <nav class="side-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#progress-section">Progress</a>
+        <a href="#faq-section">FAQ</a>
+    </nav>
+
+    <main>
+        <!-- Banner / transparent image text -->
+        <header class="banner" id="home">
+            <img src="banner.jpg" alt="Nature scene for EcoKampus Volunteer Day">
+            <div class="banner-overlay">
+                <h1>EcoKampus Volunteer Day</h1>
+                <p>Small actions, greener campus, brighter future.</p>
+            </div>
+        </header>
+
+        <!-- Automatic slideshow -->
+        <section class="section slideshow-section" aria-labelledby="gallery-title">
+            <h2 id="gallery-title">Our Green Activities</h2>
+            <p class="section-intro">Explore moments from our campus environmental activities.</p>
+            <div class="slideshow" aria-live="polite">
+                <div class="slide">
+                    <img src="photo1.jpeg" alt="Campus nature and green surroundings">
+                    <p class="slide-caption">Care for our environment</p>
+                </div>
+                <div class="slide">
+                    <img src="photo2.jpeg" alt="Students and volunteers at an outdoor location">
+                    <p class="slide-caption">Volunteer together</p>
+                </div>
+                <div class="slide">
+                    <img src="photo3.jpeg" alt="A peaceful green landscape">
+                    <p class="slide-caption">Build a greener tomorrow</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Volunteer progress bar -->
+        <section class="section progress-section" id="progress-section">
+            <h2>Volunteer Registration Progress</h2>
+            <p>Click “Join as Volunteer” to add registrations to the progress bar.</p>
+            <div class="progress-container" role="progressbar"
+                 aria-label="Volunteer registration progress"
+                 aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressTrack">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+            <p class="percentage" id="percentage">0%</p>
+            <p class="full-message" id="fullMessage" role="status"></p>
+            <div class="button-row">
+                <button type="button" id="join">Join as Volunteer</button>
+                <button type="button" id="resetProgress" class="secondary-button">Reset</button>
+            </div>
+        </section>
+
+        <!-- Three independent FAQ items -->
+        <section class="section faq-section" id="faq-section">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <button type="button" class="collapsible" aria-expanded="false">
+                    Who can join?
+                    <span class="faq-symbol" aria-hidden="true">+</span>
+                </button>
+                <div class="content">
+                    <p>All UMT students who are interested in protecting the environment are welcome.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="collapsible" aria-expanded="false">
+                    What should I bring?
+                    <span class="faq-symbol" aria-hidden="true">+</span>
+                </button>
+                <div class="content">
+                    <p>Please bring a reusable water bottle, comfortable clothing and a positive attitude.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="collapsible" aria-expanded="false">
+                    Do I need previous experience?
+                    <span class="faq-symbol" aria-hidden="true">+</span>
+                </button>
+                <div class="content">
+                    <p>No previous experience is needed. Our team will guide all volunteers during the activity.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 EcoKampus Volunteer Day | Let's keep our campus green.</p>
+        </footer>
+    </main>
+
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>
