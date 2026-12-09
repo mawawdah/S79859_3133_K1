@@ -1,0 +1,541 @@
+/* ==============================
+   GENERAL SETTINGS
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #17233b;
+    line-height: 1.6;
+}
+
+:root {
+    --navy: #14213d;
+    --blue: #315c9b;
+    --light: #f5f7fb;
+    --white: #ffffff;
+    --muted: #68758b;
+}
+
+/* ==============================
+   SIDE NAVIGATION
+================================ */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 190px;
+    height: 100vh;
+    padding: 28px 18px;
+    background: var(--navy);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.sidebar a {
+    color: #dce6f5;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    color: white;
+    background: #315c9b;
+}
+
+/* Main page leaves room for sidebar */
+main {
+    margin-left: 190px;
+}
+
+/* ==============================
+   COMMON SECTION STYLES
+================================ */
+.section {
+    padding: 85px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: var(--navy);
+    margin: 5px 0 10px;
+}
+
+.eyebrow {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+/* ==============================
+   1. TRANSPARENT IMAGE TEXT
+================================ */
+.hero {
+    min-height: 100vh;
+    padding: 60px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(9, 20, 40, 0.68), rgba(9, 20, 40, 0.68)),
+        url("background.webp");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero .eyebrow {
+    color: #b9d5ff;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.1;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    color: #a9caff;
+}
+
+.hero-description {
+    max-width: 570px;
+    font-size: 18px;
+    margin-bottom: 28px;
+    color: #edf3ff;
+}
+
+/* Reusable button */
+.button {
+    display: inline-block;
+    border: none;
+    border-radius: 30px;
+    padding: 13px 25px;
+    background: var(--blue);
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #244574;
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   2. FORM ON IMAGE
+================================ */
+.login-section {
+    min-height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:
+        linear-gradient(rgba(10, 22, 42, 0.48), rgba(10, 22, 42, 0.48)),
+        url("login-bg.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 410px;
+    padding: 38px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.login-card h2 {
+    font-size: 30px;
+    margin: 5px 0;
+}
+
+.login-card .muted {
+    margin-bottom: 25px;
+}
+
+.login-card label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.login-card input:focus {
+    outline: 2px solid #9bbce9;
+    border-color: var(--blue);
+}
+
+.full-button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.form-message {
+    min-height: 24px;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* ==============================
+   3. AUTOMATIC SLIDESHOW
+================================ */
+.slideshow {
+    position: relative;
+    max-width: 900px;
+    height: 440px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #dce3ee;
+    box-shadow: 0 12px 30px rgba(20, 33, 61, 0.12);
+}
+
+.slideshow img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.slide-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 22px;
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+}
+
+.slide-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    background: rgba(255, 255, 255, 0.85);
+    color: var(--navy);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.slide-control:hover {
+    background: white;
+}
+
+.prev { left: 15px; }
+.next { right: 15px; }
+
+.slide-dots {
+    display: flex;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 18px;
+}
+
+.slide-dot {
+    width: 10px;
+    height: 10px;
+    border: none;
+    border-radius: 50%;
+    background: #bdc8d8;
+    cursor: pointer;
+}
+
+.slide-dot.active {
+    background: var(--blue);
+}
+
+/* ==============================
+   4. PROFILE CARD
+================================ */
+.about-section {
+    background: #eaf0f8;
+}
+
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    max-width: 850px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(20, 33, 61, 0.08);
+}
+
+.profile-image {
+    width: 210px;
+    height: 210px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profile-info h3 {
+    font-size: 27px;
+    color: var(--navy);
+}
+
+.profile-role {
+    color: var(--blue);
+    font-weight: bold;
+    margin: 5px 0 15px;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    color: var(--blue);
+    text-decoration: none;
+    border: 1px solid #b9cbe4;
+    border-radius: 20px;
+    padding: 7px 14px;
+    font-size: 14px;
+}
+
+.social-links a:hover {
+    background: var(--blue);
+    color: white;
+}
+
+/* ==============================
+   5. PROGRESS BAR
+================================ */
+.skills-list {
+    max-width: 750px;
+    margin: auto;
+}
+
+.skill {
+    margin: 25px 0;
+}
+
+.skill-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 9px;
+    font-weight: bold;
+}
+
+.progress-track {
+    height: 13px;
+    background: #dce4ef;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0;
+    height: 100%;
+    background: linear-gradient(90deg, #315c9b, #79a9e8);
+    border-radius: 20px;
+    transition: width 1.3s ease;
+}
+
+/* ==============================
+   6. COLLAPSIBLE / FAQ
+================================ */
+.faq-section {
+    background: #eaf0f8;
+}
+
+.faq-list {
+    max-width: 800px;
+    margin: auto;
+}
+
+.faq-item {
+    margin-bottom: 13px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(20, 33, 61, 0.05);
+}
+
+.faq-question {
+    width: 100%;
+    padding: 19px 22px;
+    display: flex;
+    justify-content: space-between;
+    border: none;
+    background: white;
+    color: var(--navy);
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-question:hover {
+    background: #f4f7fc;
+}
+
+.faq-question span {
+    font-size: 22px;
+    color: var(--blue);
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 22px 20px;
+    color: var(--muted);
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+/* ==============================
+   CONTACT AND FOOTER
+================================ */
+.contact-section {
+    text-align: center;
+}
+
+footer {
+    padding: 22px;
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+@media screen and (max-width: 850px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: sticky;
+        top: 0;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 10px;
+        gap: 4px;
+    }
+
+    .logo {
+        display: none;
+    }
+
+    .sidebar a {
+        padding: 9px 10px;
+        font-size: 13px;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    .hero {
+        min-height: 80vh;
+        padding: 35px 25px;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .sidebar a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .login-card {
+        padding: 27px;
+    }
+
+    .slideshow {
+        height: 270px;
+    }
+
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+    .profile-image {
+        width: 160px;
+        height: 160px;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+}

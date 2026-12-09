@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio | UMT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Vertical Side Navigation -->
+    <nav class="sidebar">
+        <div class="logo">AM.</div>
+        <a href="#home" class="active">Home</a>
+        <a href="#login">Login</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">My Skills</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <!-- 1. Transparent Image Text -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">COMPUTER SCIENCE STUDENT · UMT</p>
+                <h1>Hello, I'm <span>Alyani</span></h1>
+                <p class="hero-description">
+                    I enjoy exploring technology, learning programming
+                    and creating meaningful digital experiences.
+                </p>
+                <a href="#about" class="button">Explore My Portfolio</a>
+            </div>
+        </section>
+
+        <!-- 2. Form on Image -->
+        <section id="login" class="login-section section">
+            <div class="login-card">
+                <p class="eyebrow">MEMBER AREA</p>
+                <h2>Welcome Back</h2>
+                <p class="muted">Enter your details to try the demo login.</p>
+                <form id="loginForm">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" placeholder="Your name" required>
+
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter password" required>
+
+                    <button type="submit" class="button full-button">Login</button>
+                    <p id="loginMessage" class="form-message" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- 3. Automatic Slideshow -->
+        <section id="gallery" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">MY INSPIRATION</p>
+                <h2>Photo Gallery</h2>
+                <p class="muted">A few moments and places that inspire creativity.</p>
+            </div>
+            <div class="slideshow">
+                <img id="slideImage"
+                     src="slide1.webp"
+                     alt="Laptop and workspace">
+                <div class="slide-caption" id="slideCaption">Technology & Creativity</div>
+                <button class="slide-control prev" id="prevSlide" aria-label="Previous image">&#10094;</button>
+                <button class="slide-control next" id="nextSlide" aria-label="Next image">&#10095;</button>
+            </div>
+            <div class="slide-dots" id="slideDots"></div>
+        </section>
+
+        <!-- 4. Profile Card -->
+        <section id="about" class="section about-section">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About Me</h2>
+            </div>
+            <article class="profile-card">
+                <img class="profile-image"
+                     src="profile.webp"
+                     alt="Profile portrait">
+                <div class="profile-info">
+                    <h3>Alyani Mawawdah</h3>
+                    <p class="profile-role">Bachelor of Computer Science Student</p>
+                    <p>
+                        I am a Computer Science student at Universiti Malaysia
+                        Terengganu. I am interested in technology, programming,
+                        web development and learning new skills.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- 5. Progress Bar -->
+        <section id="skills" class="section skills-section">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I'M LEARNING</p>
+                <h2>My Skills</h2>
+                <p class="muted">Illustrative self-assessed skill levels for this portfolio.</p>
+            </div>
+            <div class="skills-list">
+                <div class="skill">
+                    <div class="skill-label"><span>HTML</span><span>90%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-progress="90"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-label"><span>CSS</span><span>80%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-progress="80"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-label"><span>JavaScript</span><span>70%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-progress="70"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-label"><span>SQL</span><span>75%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-progress="75"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Collapsible Section -->
+        <section id="faq" class="section faq-section">
+            <div class="section-heading">
+                <p class="eyebrow">MORE INFORMATION</p>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        What are your interests? <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>I enjoy programming, listening to music, watching movies, photography and exploring nature.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        What are you studying? <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>I am studying Computer Science at Universiti Malaysia Terengganu (UMT).</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        What is your goal? <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>My goal is to improve my technical skills and build useful, user-friendly digital solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section contact-section">
+            <div class="section-heading">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Contact Me</h2>
+                <p class="muted">Thank you for visiting my personal portfolio.</p>
+            </div>
+            <a class="button" href="mailto:your-email@example.com">Send an Email</a>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 My Personal Portfolio | Universiti Malaysia Terengganu</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
